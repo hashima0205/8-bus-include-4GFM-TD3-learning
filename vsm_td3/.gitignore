@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+model/
+logs/
+output/
+plots/data/
+plots/pdf/
+plots/png/
+plots/*.pdf
